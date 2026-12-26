@@ -1,0 +1,23 @@
+{
+  "Anno": 8,
+  "ModID": "anno-117-fixes-jeffmanzione",
+  "Version": "1.1.0",
+  "Difficulty": "unchanged",
+  "GameSetup": {
+    "RequiresNewGame": false,
+    "SafeToRemove": true,
+    "Multiplayer": true,
+    "Campaign": true
+  },
+  "ModName": {
+    "English": "Anno 117 Fixes"
+  },
+  "Category": {
+    "English": "Fix"
+  },
+  "Description": {
+    "English": "Fixes bugs in Anno 117 v3.0.2.\n- Aulus Aurius Aureus, Auric Auk also gives the Aegyptus gold fertility to Aegyptus gold mines and gold washers.\n- Consentia Stolata, Coveter of Fine Apparel also affects the Latium Jeweller."
+  },
+  "CreatorName": "jeffmanzione",
+  "CreatorContact": "https://github.com/jeffmanzione/anno-117-fixes"
+}

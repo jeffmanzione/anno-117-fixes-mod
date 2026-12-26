@@ -1,0 +1,5 @@
+<ModOps>
+  <!-- Anno 117 Fixes: each fix lives in its own include file. -->
+  <Include File="fix-aulus-aegyptus-gold.include.xml" />
+  <Include File="fix-consentia-jewellers.include.xml" />
+</ModOps>

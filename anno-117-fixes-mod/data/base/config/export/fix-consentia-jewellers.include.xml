@@ -1,0 +1,27 @@
+<ModOps>
+  <!--
+    Fix: Consentia Stolata, Coveter of Fine Apparel (item 185162) does not affect
+    the Latium Jeweller.
+
+    Vanilla (v3.0.2):
+      Item 185162
+        Effect (radius, "Jeweller in range")
+          Buffs         -> 185163  +50% productivity, +50% workforce needed
+          BoostBuffs    -> 185164  +75% productivity, +50% workforce needed,
+                                   additional 1t Brooches every 6 cycles
+          Targets       -> 152686  Jeweller (Aegyptus) only
+        Mythic effect (island, "Clothiers on Island")
+          Buffs         -> 185168  income and prestige area effect
+
+    The radius effect is meant for every Jeweller, but only the Aegyptus Jeweller is
+    listed, so the Latium Jeweller (3192), which also makes Brooches, gets nothing.
+    Other Jeweller specialists, such as Palaephaesta (51342) and The Lapidarius
+    Aureate (44089), list both Jewellers.
+
+    This fix adds the Latium Jeweller to the radius effect's targets, unless it is
+    already listed there.
+  -->
+  <ModOp Type="add" GUID="185162" Path="/Values/Effect/Targets[not(Item/GUID='3192')]" AllowNoMatch="1">
+    <Item><GUID>3192</GUID></Item>
+  </ModOp>
+</ModOps>
