@@ -1,4 +1,4 @@
-# anno-117-fixes
+# anno-117-fixes-mod
 Some fixes to bugs in Anno 117
 
 All fixes are in one mod, [anno-117-fixes-mod](anno-117-fixes-mod/). It targets game version 3.0.2.
